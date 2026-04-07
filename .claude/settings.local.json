@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite:*)",
+      "Bash(npm install:*)",
+      "Bash(timeout 5 node src/index.js)",
+      "Bash(node:*)",
+      "Bash(docker compose:*)",
+      "Bash(curl -s -X POST http://localhost:3000/api/orders -H \"Content-Type: application/json\" -d '{\"\"customerId\"\":\"\"cust-1\"\",\"\"items\"\":[{\"\"productId\"\":\"\"p1\"\",\"\"name\"\":\"\"Product A\"\",\"\"quantity\"\":2,\"\"price\"\":29.90}]}')",
+      "Bash(curl -s -X POST http://localhost:3000/api/orders -H \"Content-Type: application/json\" -d '{\"\"customerId\"\":\"\"cust-2\"\",\"\"items\"\":[{\"\"productId\"\":\"\"p2\"\",\"\"name\"\":\"\"Product B\"\",\"\"quantity\"\":1,\"\"price\"\":99.90}]}')"
+    ]
+  }
+}
